@@ -1,0 +1,31 @@
+{
+  "name": "sit725-6.1c",
+  "version": "1.0.0",
+  "description": "sit 725 week 6 books catalog with mocha and chai tests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "mocha --reporter spec"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obj809/SIT725_s226032824.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/obj809/SIT725_s226032824/issues"
+  },
+  "homepage": "https://github.com/obj809/SIT725_s226032824/tree/main/6.1C",
+  "dependencies": {
+    "express": "^4.22.3",
+    "mongoose": "^9.13.2"
+  },
+  "devDependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3",
+    "request": "^2.88.2"
+  }
+}
