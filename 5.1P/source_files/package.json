@@ -1,0 +1,23 @@
+{
+  "name": "sit725-5.1p",
+  "version": "1.0.0",
+  "description": "sit 725 week 5 mvc books catalog",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obj809/SIT725_s226032824.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/obj809/SIT725_s226032824/issues"
+  },
+  "homepage": "https://github.com/obj809/SIT725_s226032824/tree/main/5.1P",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
