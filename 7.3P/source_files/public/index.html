@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Order Tracker</title>
+</head>
+<body>
+  <h1>Live Order Tracker - s226032824</h1>
+
+  <form id="order-form">
+    <input id="name" placeholder="Name" required>
+    <input id="item" placeholder="Item" required>
+    <button type="submit">Place order</button>
+  </form>
+
+  <h2>Orders</h2>
+  <ul id="orders"></ul>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

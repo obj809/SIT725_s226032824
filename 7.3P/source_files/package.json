@@ -1,0 +1,24 @@
+{
+  "name": "sit725-7.3p",
+  "version": "1.0.0",
+  "description": "sit 725 week 7 live order status tracker with socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obj809/SIT725_s226032824.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/obj809/SIT725_s226032824/issues"
+  },
+  "homepage": "https://github.com/obj809/SIT725_s226032824/tree/main/7.3P",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
