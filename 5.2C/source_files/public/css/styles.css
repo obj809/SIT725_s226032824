@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #222;
+}
+
+h1 {
+  font-size: 1.4rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+#get-books-btn {
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  color: #fff;
+  background: #1f5f8b;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#get-books-btn:hover {
+  background: #174a6d;
+}
+
+#book-list,
+#book-details {
+  margin-top: 20px;
+  padding: 10px 14px;
+  background: #eee;
+  border: 1px solid #999;
+}
+
+#book-list:empty,
+#book-details:empty {
+  display: none;
+}
+
+#book-list {
+  list-style: none;
+}
+
+#book-list li {
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+#book-list li:hover {
+  color: #1f5f8b;
+  text-decoration: underline;
+}
+
+#book-details p {
+  margin: 6px 0;
+}
